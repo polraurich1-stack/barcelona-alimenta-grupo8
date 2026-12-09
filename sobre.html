@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre · Barcelona Alimenta</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Public+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span><a href="index.html">Barcelona Alimenta</a></div>
+  <nav><a href="index.html">Mapa e indicadores</a><a href="sobre.html" class="on">Sobre</a></nav>
+</header>
+<main class="doc">
+  <p class="eyebrow">Fuentes, método y licencia</p>
+  <h1>Sobre este dashboard</h1>
+  <p class="lead">Prototipo del proyecto <b>Barcelona Alimenta</b>, trabajo final de la asignatura Gestión de Proyectos (Grado en Ciudades Inteligentes y Sostenibles, UAB, curso 2026/27). Grupo 8: Oriol Carbó Molera, Xavier Vara Anido, Hèctor Villanueva Azuara y Pol Raurich Barba.</p>
+
+  <h2>Pregunta</h2>
+  <p>¿Qué barrios de Barcelona tienen menos acceso a alimentación de proximidad, y qué proyectos urbanos podrían reducir esa brecha? Aquí «sostenible» significa proximidad y circuitos cortos, no certificación de los productos, porque los datos abiertos no la recogen.</p>
+
+  <h2>Fuentes de datos</h2>
+  <p>Todos los datos vienen de <a href="https://opendata-ajuntament.barcelona.cat/">Open Data BCN</a> (Ajuntament de Barcelona), con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Se descargaron el 9 de diciembre de 2026.</p>
+  <table>
+    <tr><th>Dataset</th><th>Uso</th><th>Notas</th></tr>
+    <tr><td><a href="https://opendata-ajuntament.barcelona.cat/data/es/dataset/mercats-municipals">Mercados municipales</a></td><td>Mercados de alimentación</td><td>43 mercados en el dataset; se excluyen 4 que no son de alimentación (Encants de Bellcaire, Encants y Mercat Dominical de Sant Antoni, Mercat de les Flors): quedan 39.</td></tr>
+    <tr><td><a href="https://opendata-ajuntament.barcelona.cat/data/es/dataset/horts-urbans">Huertos urbanos</a></td><td>Huertos</td><td>15 huertos de la red municipal. No incluye huertos comunitarios privados ni de entidades.</td></tr>
+    <tr><td><a href="https://opendata-ajuntament.barcelona.cat/data/es/dataset/equipament-mercats-i-centres-comercials">Equipamientos de mercados y centros comerciales</a></td><td>Ferias alimentarias al aire libre</td><td>De las 44 ferias y mercados de calle, solo se cuentan las 6 de alimentación (productos naturales, embutidos, productos tradicionales, artesanos de la alimentación, Mercat de Pagès y Mercat de la Terra). Dataset actualizado por última vez en 2021.</td></tr>
+    <tr><td><a href="https://opendata-ajuntament.barcelona.cat/data/es/dataset/pad_mdbas_sexe">Población por sexo (padrón)</a></td><td>Población por barrio</td><td>Padrón a 1 de enero de 2026, sumado por barrio: 1.729.963 habitantes.</td></tr>
+    <tr><td><a href="https://opendata-ajuntament.barcelona.cat/data/es/dataset/renda-disponible-llars-bcn">Renta disponible de los hogares por persona</a></td><td>Renta por barrio</td><td>Año 2023, por sección censal. Se agrega a barrio con la media simple de sus secciones.</td></tr>
+    <tr><td><a href="https://github.com/martgnz/bcn-geodata">Límites de barrio (bcn-geodata)</a></td><td>Mapa</td><td>Los 73 barrios oficiales, derivados de la cartografía del Ajuntament. Geometría simplificada para la web.</td></tr>
+  </table>
+
+  <h2>Indicadores</h2>
+  <table>
+    <tr><th>Indicador</th><th>Cómo se calcula</th></tr>
+    <tr><td>Puntos por 10.000 hab.</td><td>(mercados + huertos + ferias alimentarias dentro del barrio) ÷ población × 10.000. Cada punto se asigna al barrio cuyo polígono lo contiene.</td></tr>
+    <tr><td>Distancia al mercado más cercano</td><td>Distancia en línea recta (km) desde el centro del barrio al mercado municipal más próximo, esté o no en el mismo barrio.</td></tr>
+    <tr><td>Renta disponible por persona</td><td>Media de las secciones censales del barrio (€/año, 2023).</td></tr>
+    <tr><td>Índice de prioridad (0–100)</td><td>Media de tres percentiles entre los 73 barrios: percentil de la distancia al mercado, 100 − percentil de puntos por 10.000 hab. y 100 − percentil de la renta. Más alto = más necesidad.</td></tr>
+  </table>
+
+  <h2>Intervenciones propuestas</h2>
+  <p>Para cada barrio el dashboard sugiere una intervención con una regla sencilla que el grupo ha definido:</p>
+  <ul>
+    <li><b>Mercado itinerante semanal</b> si el mercado municipal más cercano está a 1 km o más.</li>
+    <li><b>Huerto comunitario con compostaje</b> si no tiene huerto y supera los 10.000 habitantes.</li>
+    <li><b>Punto de venta de circuito corto</b> (tipo mercado de payés) en el resto de casos.</li>
+  </ul>
+  <p>Es una orientación para la discusión, no una recomendación técnica cerrada.</p>
+
+  <h2>Limitaciones</h2>
+  <ul>
+    <li>Solo cuenta oferta pública o de proximidad registrada en datos abiertos: no incluye supermercados, fruterías ni comercio de barrio, que también dan acceso a alimentos.</li>
+    <li>La distancia es en línea recta desde el centro del barrio; no tiene en cuenta pendientes, transporte público ni dónde vive exactamente la gente.</li>
+    <li>La renta por barrio es una media simple de secciones censales, no ponderada por población.</li>
+    <li>El dataset de ferias no se actualiza desde 2021 y el de huertos solo recoge la red municipal.</li>
+    <li>Los límites entre barrios pueden asignar un punto situado en la frontera al barrio vecino.</li>
+  </ul>
+
+  <h2>Reproducir los datos</h2>
+  <p>El script <code>scripts/preparar_datos.py</code> del <a href="https://github.com/polraurich1-stack/barcelona-alimenta-grupo8">repositorio</a> descarga los datasets de la API de Open Data BCN y genera los ficheros de <code>data/</code>: <a href="data/indicadores_barrios.csv">indicadores_barrios.csv</a>, <a href="data/indicadores_barrios.json">indicadores_barrios.json</a>, <a href="data/puntos_alimentacion.json">puntos_alimentacion.json</a> y <a href="data/barrios.geojson">barrios.geojson</a>.</p>
+
+  <h2>Uso de inteligencia artificial</h2>
+  <p class="note">Se han usado herramientas de IA como apoyo para descargar y explorar los datos y para generar el código del dashboard. La pregunta, la definición de los indicadores, la interpretación y las decisiones son del grupo, que ha revisado las cifras frente a los datos originales.</p>
+
+  <h2>Licencia</h2>
+  <p>Contenido y datos derivados bajo <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Atribución: «Barcelona Alimenta, Grupo 8 (UAB), con datos de Open Data BCN, Ajuntament de Barcelona».</p>
+</main>
+<footer class="foot"><p><a href="index.html">← Volver al mapa</a></p></footer>
+</body>
+</html>

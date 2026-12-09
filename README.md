@@ -37,7 +37,7 @@ No todos los barrios de Barcelona tienen el mismo acceso a alimentos frescos y d
 
 - [x] Enfoque, tema y reto definidos y recogidos en este README.
 - [ ] Propuesta escrita completa: reto, plan de gestión, costes, riesgos, impacto, stakeholders y gobernanza.
-- [ ] Prototipo: dashboard online publicado en GitHub Pages, con al menos 3 indicadores por barrio, un mapa y una página «Sobre» con fuentes, método y licencia.
+- [x] Prototipo: dashboard online publicado en GitHub Pages, con al menos 3 indicadores por barrio, un mapa y una página «Sobre» con fuentes, método y licencia → <https://polraurich1-stack.github.io/barcelona-alimenta-grupo8/>
 - [ ] WBS, PERT y Gantt elaborados; tablero Kanban actualizado semanalmente (versión inicial ya publicada).
 - [ ] Matriz de riesgos y Teoría del Cambio con indicadores de impacto.
 - [ ] Roles asumidos y cumplidos según la matriz RACI.
@@ -64,31 +64,40 @@ Todos los miembros revisan los entregables y participan en la presentación oral
 
 ## 6. Estructura del repositorio
 
-`index.html`, `sobre.html` y `data/` se añadirán cuando se desarrolle el prototipo (tareas L y M).
+El dashboard es una web estática (HTML, CSS y JavaScript con [Leaflet](https://leafletjs.com/)) que se publica con GitHub Pages desde la raíz de la rama `main`.
 
 ```
 barcelona-alimenta-grupo8/
 ├─ README.md
-├─ LICENSE             (CC BY 4.0)
-├─ index.html          (dashboard, raíz del sitio) · pendiente
-├─ sobre.html          (fuentes, método y licencia) · pendiente
-├─ docs/
-│  ├─ plan.md          (WBS, PERT, Gantt, Kanban, riesgos, RACI)
-│  └─ pert.xlsx        (cálculo PERT)
-└─ data/               (datasets limpios) · pendiente
+├─ LICENSE                       (CC BY 4.0)
+├─ index.html                    (dashboard: mapa, indicadores, ranking y tabla)
+├─ sobre.html                    (fuentes, método, limitaciones y licencia)
+├─ estilo.css · app.js           (estilos y lógica del dashboard)
+├─ data/
+│  ├─ indicadores_barrios.csv    (indicadores de los 73 barrios; también en .json)
+│  ├─ puntos_alimentacion.json   (mercados, huertos y ferias alimentarias con coordenadas)
+│  └─ barrios.geojson            (límites de barrio simplificados)
+├─ scripts/
+│  └─ preparar_datos.py          (descarga Open Data BCN y genera data/)
+└─ docs/
+   ├─ plan.md                    (WBS, PERT, Gantt, Kanban, riesgos, RACI)
+   └─ pert.xlsx                  (cálculo PERT)
 ```
+
+Para regenerar los datos: `pip install shapely` y `python scripts/preparar_datos.py`. Para ver la web en local: `python -m http.server` en la raíz y abrir <http://localhost:8000>.
 
 ## 7. Datos y licencias
 
-Fuente principal: Open Data BCN (Ajuntament de Barcelona), con licencia Creative Commons Attribution 4.0. Datasets previstos (localizados en el portal; falta validar su uso en la tarea B):
+Fuente principal: Open Data BCN (Ajuntament de Barcelona), con licencia Creative Commons Attribution 4.0. Datasets usados (descargados el 09/12/2026):
 
-- Mercados municipales de la ciudad de Barcelona (CSV, actualización semanal)
-- Huertos urbanos de la ciudad de Barcelona (CSV y JSON)
-- Mercados y ferias al aire libre de la ciudad de Barcelona (localizado en el portal; pendiente de validar)
-- Renta disponible de los hogares por persona, por secciones censales (CSV); habrá que agregarla a barrios
-- Población por barrio (pendiente de seleccionar el dataset concreto)
+- Mercados municipales: 39 de alimentación (se excluyen 4 que no lo son).
+- Huertos urbanos: 15 de la red municipal.
+- Equipamientos de mercados y centros comerciales: 6 ferias de alimentación al aire libre (de 44 ferias y mercados de calle).
+- Población por sexo y sección censal (padrón a 01/01/2026), sumada por barrio.
+- Renta disponible de los hogares por persona (2023), por sección censal, con la media simple por barrio.
+- Límites de los 73 barrios: [bcn-geodata](https://github.com/martgnz/bcn-geodata).
 
-Los datasets definitivos y su fecha de actualización se documentarán en `sobre.html`. Licencia del repositorio: [CC BY 4.0](LICENSE).
+Indicadores, fórmula del índice de prioridad y limitaciones: ver [`sobre.html`](sobre.html). Licencia del repositorio: [CC BY 4.0](LICENSE).
 
 ## 8. Uso de herramientas de IA
 

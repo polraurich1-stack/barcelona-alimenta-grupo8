@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barcelona Alimenta · Acceso a alimentación de proximidad por barrio</title>
+<meta name="description" content="Dashboard del Grupo 8 (Gestión de Proyectos, UAB): acceso a mercados municipales, huertos urbanos y ferias alimentarias en los 73 barrios de Barcelona.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Public+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span><a href="index.html">Barcelona Alimenta</a></div>
+  <nav><a href="index.html" class="on">Mapa e indicadores</a><a href="sobre.html">Sobre</a></nav>
+</header>
+
+<main>
+  <section class="intro">
+    <p class="eyebrow">Gestión de Proyectos · UAB 2026/27 · Grupo 8</p>
+    <h1>¿Qué barrios de Barcelona tienen menos acceso a alimentación de proximidad?</h1>
+    <p class="lead">Mercados municipales, huertos urbanos y ferias alimentarias en los 73 barrios, cruzados con población y renta. Datos abiertos del Ajuntament de Barcelona.</p>
+  </section>
+
+  <section class="kpis" id="kpis" aria-label="Cifras clave"></section>
+
+  <section class="mapwrap">
+    <div class="controls">
+      <label class="ctl-label" for="ind">Indicador del mapa</label>
+      <div class="seg" id="ind" role="radiogroup" aria-label="Indicador del mapa"></div>
+      <fieldset class="layers"><legend>Puntos en el mapa</legend>
+        <label><input type="checkbox" data-t="mercat" checked> <span class="sw mercat"></span>Mercados municipales</label>
+        <label><input type="checkbox" data-t="hort" checked> <span class="sw hort"></span>Huertos urbanos</label>
+        <label><input type="checkbox" data-t="fira" checked> <span class="sw fira"></span>Ferias alimentarias</label>
+      </fieldset>
+      <div id="legend" class="legend"></div>
+      <p class="hint">Pulsa un barrio para ver su ficha.</p>
+    </div>
+    <div id="map" role="region" aria-label="Mapa de barrios de Barcelona"></div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </section>
+
+  <section class="two">
+    <div class="block">
+      <h2>Barrios prioritarios</h2>
+      <p class="sub">Los 10 barrios con mayor índice de prioridad: más lejos de un mercado, menos puntos por habitante y menos renta. La intervención es una propuesta del grupo.</p>
+      <div class="tablewrap"><table class="rank" id="rank">
+        <thead><tr><th>#</th><th>Barrio</th><th>Distrito</th><th class="n">Población</th><th class="n">Puntos / 10.000 hab.</th><th class="n">Mercado más cercano</th><th class="n">Renta / persona</th><th>Intervención propuesta</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </div>
+    <div class="block">
+      <h2>Renta y distancia al mercado</h2>
+      <p class="sub">Cada punto es un barrio. Arriba a la izquierda, la doble brecha: poca renta y el mercado lejos. En naranja, los 10 prioritarios (pasa el ratón por encima para ver cada barrio).</p>
+      <div id="scatter" class="scatter"></div>
+    </div>
+  </section>
+
+  <section class="block full">
+    <h2>Todos los barrios</h2>
+    <p class="sub">Pulsa una cabecera para ordenar. Descarga: <a href="data/indicadores_barrios.csv">indicadores_barrios.csv</a> · <a href="data/puntos_alimentacion.json">puntos_alimentacion.json</a></p>
+    <div class="tablewrap tall"><table class="rank" id="all">
+      <thead><tr>
+        <th data-k="barrio">Barrio</th><th data-k="distrito_nombre">Distrito</th><th class="n" data-k="poblacion">Población</th>
+        <th class="n" data-k="mercados">Mercados</th><th class="n" data-k="huertos">Huertos</th><th class="n" data-k="ferias">Ferias</th>
+        <th class="n" data-k="puntos_10k">Puntos / 10.000 hab.</th><th class="n" data-k="dist_mercado_km">Mercado más cercano (km)</th>
+        <th class="n" data-k="renta">Renta / persona (€)</th><th class="n" data-k="prioridad">Prioridad (0–100)</th>
+      </tr></thead><tbody></tbody>
+    </table></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Datos: <a href="https://opendata-ajuntament.barcelona.cat/">Open Data BCN</a>, Ajuntament de Barcelona (CC BY 4.0) · Mapa base © OpenStreetMap, © CARTO · Proyecto del Grupo 8: Oriol Carbó, Xavier Vara, Hèctor Villanueva y Pol Raurich · <a href="sobre.html">Fuentes y método</a></p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
