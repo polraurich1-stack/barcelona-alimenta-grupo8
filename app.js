@@ -55,8 +55,8 @@
 
   // Mapa
   const map = L.map('map', { zoomSnap: 0.25, scrollWheelZoom: false }).setView([41.395, 2.165], 12.25);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
-    attribution: '© OpenStreetMap · © CARTO', subdomains: 'abcd', maxZoom: 18 }).addTo(map);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Mapa base © Esri, HERE, Garmin, © OpenStreetMap', maxZoom: 16 }).addTo(map);
   let current = 'prioridad', selected = null;
   const layer = L.geoJSON(geo, {
     style: f => ({ weight: 1, color: '#FFFDF7', fillOpacity: .85, fillColor: color(current, byCode.get(f.properties.codigo)[current]) }),
@@ -67,7 +67,7 @@
     }
   }).addTo(map);
   map.fitBounds(layer.getBounds(), { padding: [10, 10] });
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png', { subdomains: 'abcd', maxZoom: 18, pane: 'shadowPane' }).addTo(map);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, pane: 'shadowPane' }).addTo(map);
 
   const PCOL = { mercat: '#1F2A1E', hort: '#3E9C5A', fira: '#E07A2F' };
   const PNAME = { mercat: 'Mercado municipal', hort: 'Huerto urbano', fira: 'Feria alimentaria' };
