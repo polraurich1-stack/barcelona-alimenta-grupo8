@@ -7,6 +7,10 @@
 
 ---
 
+**Entregables:** [propuesta escrita](docs/propuesta.md) · [dashboard](https://polraurich1-stack.github.io/barcelona-alimenta-grupo8/) · [presentación](docs/presentacion/) y [guion](docs/guion.md)
+
+![Captura del dashboard](docs/img/dashboard.jpg)
+
 ## 1. Reto
 
 No todos los barrios de Barcelona tienen el mismo acceso a alimentos frescos y de proximidad (mercados municipales, huertos urbanos, mercados al aire libre). Esa desigualdad se cruza con la renta y la densidad de población, y no hemos localizado una visión sencilla y pública que permita verla barrio a barrio.
@@ -36,13 +40,13 @@ No todos los barrios de Barcelona tienen el mismo acceso a alimentos frescos y d
 ## 3. Criterios mínimos de éxito
 
 - [x] Enfoque, tema y reto definidos y recogidos en este README.
-- [ ] Propuesta escrita completa: reto, plan de gestión, costes, riesgos, impacto, stakeholders y gobernanza.
+- [x] Propuesta escrita completa: reto, plan de gestión, costes, riesgos, impacto, stakeholders y gobernanza → [`docs/propuesta.md`](docs/propuesta.md) (pendiente de revisión del grupo).
 - [x] Prototipo: dashboard online publicado en GitHub Pages, con al menos 3 indicadores por barrio, un mapa y una página «Sobre» con fuentes, método y licencia → <https://polraurich1-stack.github.io/barcelona-alimenta-grupo8/>
-- [ ] WBS, PERT y Gantt elaborados; tablero Kanban actualizado semanalmente (versión inicial ya publicada).
-- [ ] Matriz de riesgos y Teoría del Cambio con indicadores de impacto.
+- [x] WBS, PERT y Gantt elaborados; tablero Kanban actualizado semanalmente → [`docs/plan.md`](docs/plan.md).
+- [x] Matriz de riesgos y Teoría del Cambio con indicadores de impacto → [`docs/propuesta.md`](docs/propuesta.md#3-costes-riesgos-e-impacto).
 - [ ] Roles asumidos y cumplidos según la matriz RACI.
-- [ ] Presentación oral defendida por todo el grupo.
-- [ ] Uso de IA declarado, con análisis y reflexión propios del grupo.
+- [ ] Presentación oral defendida por todo el grupo (17/12/2026) → [diapositivas](docs/presentacion/) y [guion](docs/guion.md).
+- [x] Uso de IA declarado, con análisis y reflexión propios del grupo → sección 8 de este README, [`sobre.html`](sobre.html) y [`docs/propuesta.md`](docs/propuesta.md#6-uso-de-inteligencia-artificial).
 
 ## 4. Roles
 
@@ -80,8 +84,12 @@ barcelona-alimenta-grupo8/
 ├─ scripts/
 │  └─ preparar_datos.py          (descarga Open Data BCN y genera data/)
 └─ docs/
-   ├─ plan.md                    (WBS, PERT, Gantt, Kanban, riesgos, RACI)
-   └─ pert.xlsx                  (cálculo PERT)
+   ├─ propuesta.md               (propuesta escrita completa, con project charter)
+   ├─ plan.md                    (WBS, PERT, Gantt, Kanban, riesgos, RACI y seguimiento real)
+   ├─ pert.xlsx                  (cálculo PERT)
+   ├─ guion.md                   (guion de la presentación oral)
+   ├─ presentacion/              (diapositivas en PowerPoint, con el guion en las notas)
+   └─ img/dashboard.jpg          (captura del dashboard)
 ```
 
 Para regenerar los datos: `pip install shapely` y `python scripts/preparar_datos.py`. Para ver la web en local: `python -m http.server` en la raíz y abrir <http://localhost:8000>.

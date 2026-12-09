@@ -188,3 +188,19 @@ R = hace el trabajo · A = aprueba y responde del resultado · C = consultado ·
 | K-M Prototipo (diseño, dashboard, publicación) | A | C | R | C |
 | N Propuesta escrita | A | R | C | C |
 | O Presentación oral | A/R | R | R | R |
+
+## 7. Seguimiento real (actualizado el 09/12/2026)
+
+La presentación oral se fijó para el **17/12/2026**, antes de la fecha supuesta en este plan. Se materializó el riesgo «la fecha de entrega real es anterior a la supuesta» y se aplicó la respuesta prevista: publicar el dashboard antes de vacaciones.
+
+| ID | Actividad | Fin previsto | Estado a 09/12/2026 |
+|---|---|---|---|
+| A–E | Primera entrega, charter, WBS, PERT, Gantt, RACI | 14/11/2026 | Hecho |
+| F–H | Costes, riesgos, Teoría del Cambio | 29/11/2026 | Hecho (ver [`propuesta.md`](propuesta.md)) |
+| I–J | Stakeholders, gobernanza y comunicación | 06/12/2026 | Hecho (ver [`propuesta.md`](propuesta.md)) |
+| K–L | Diseño y desarrollo del dashboard | 18/12/2026 | **Hecho el 09/12/2026**, antes de lo previsto |
+| M | Publicación en GitHub Pages y `sobre.html` | 10/01/2027 | Hecho (código y `sobre.html`); pendiente activar Pages si no está activo |
+| N | Propuesta escrita | 21/12/2026 | Borrador completo en [`propuesta.md`](propuesta.md); revisión del grupo pendiente |
+| O | Presentación oral | 18/01/2027 → **17/12/2026** | Diapositivas y [guion](guion.md) listos; ensayo pendiente |
+
+Pendiente para el grupo: revisar los apartados redactados con ayuda de IA (Teoría del Cambio, stakeholders, regla de intervenciones), ensayar la presentación cronometrada y actualizar las fechas del tablero de GitHub Projects.
