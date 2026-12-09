@@ -1,0 +1,74 @@
+codigo,barrio,distrito,poblacion,renta,mercados,huertos,ferias,puntos,puntos_10k,dist_mercado_km,mercado_cercano,prioridad,rank_prioridad,distrito_nombre
+1,el Raval,1,50863,16416,1,1,0,2,0.39,0.37,Mercat Boqueria - Sant Josep,53.2,33,Ciutat Vella
+2,el Barri Gòtic,1,27312,22139,0,0,2,2,0.73,0.43,Mercat Boqueria - Sant Josep,41.7,45,Ciutat Vella
+3,la Barceloneta,1,14665,20818,1,0,0,1,0.68,0.29,Mercat Barceloneta,38.9,48,Ciutat Vella
+4,"Sant Pere, Santa Caterina i la Ribera",1,22989,22764,1,0,0,1,0.43,0.44,Mercat Santa Caterina,45.8,42,Ciutat Vella
+5,el Fort Pienc,2,37672,27241,1,0,0,1,0.27,0.2,Mercat Fort Pienc,28.7,64,Eixample
+6,la Sagrada Família,2,53201,25915,1,1,1,3,0.56,0.05,Mercat Sagrada Família,21.8,72,Eixample
+7,la Dreta de l'Eixample,2,45464,35332,1,0,0,1,0.22,0.2,Mercat Concepció,25.0,69,Eixample
+8,l'Antiga Esquerra de l'Eixample,2,42921,32767,1,0,0,1,0.23,0.18,Mercat Ninot,25.9,68,Eixample
+9,la Nova Esquerra de l'Eixample,2,59117,29378,0,0,0,0,0.0,0.7,Mercat Ninot,63.0,25,Eixample
+10,Sant Antoni,2,38978,26589,1,0,0,1,0.26,0.26,Mercat Sant Antoni,34.7,57,Eixample
+11,el Poble-sec,3,40136,20890,0,0,1,1,0.25,1.55,Mercat Sant Antoni,74.1,12,Sants-Montjuïc
+12,la Marina del Prat Vermell,3,3174,19074,0,0,0,0,0.0,2.38,Mercat de la Marina,92.6,2,Sants-Montjuïc
+13,la Marina de Port,3,31768,19717,1,1,0,2,0.63,0.07,Mercat de la Marina,35.2,56,Sants-Montjuïc
+14,la Font de la Guatlla,3,10869,24528,0,0,0,0,0.0,0.61,Mercat d'Hostafrancs,68.1,17,Sants-Montjuïc
+15,Hostafrancs,3,17021,23353,1,0,0,1,0.59,0.04,Mercat d'Hostafrancs,26.4,67,Sants-Montjuïc
+16,la Bordeta,3,21153,23278,0,0,0,0,0.0,0.67,Mercat de Sants,73.6,13,Sants-Montjuïc
+17,Sants - Badal,3,25243,22539,0,0,0,0,0.0,0.5,Mercat de Sants,71.3,14,Sants-Montjuïc
+18,Sants,3,46676,25562,1,0,1,2,0.43,0.37,Mercat de Sants,33.8,61,Sants-Montjuïc
+19,les Corts,4,46672,32838,1,0,0,1,0.21,0.52,Mercat Les Corts,42.6,44,Les Corts
+20,la Maternitat i Sant Ramon,4,24622,29377,0,1,0,1,0.41,1.08,Mercat Les Corts,48.6,40,Les Corts
+21,Pedralbes,4,12479,46631,0,1,0,1,0.8,1.32,Mercat Sarrià,36.6,53,Les Corts
+22,"Vallvidrera, el Tibidabo i les Planes",5,4867,34775,0,1,0,1,2.05,3.4,Mercat Sarrià,38.0,51,Sarrià-Sant Gervasi
+23,Sarrià,5,24937,41589,1,0,1,2,0.8,0.49,Mercat Sarrià,23.1,70,Sarrià-Sant Gervasi
+24,les Tres Torres,5,16341,49258,1,0,0,1,0.61,0.25,Mercat Tres Torres,14.8,73,Sarrià-Sant Gervasi
+25,Sant Gervasi - la Bonanova,5,26801,43217,1,1,0,2,0.75,0.84,Mercat Sant Gervasi,34.3,58,Sarrià-Sant Gervasi
+26,Sant Gervasi - Galvany,5,49202,44003,1,0,0,1,0.2,0.1,Mercat Galvany,22.7,71,Sarrià-Sant Gervasi
+27,el Putxet i el Farró,5,30795,34779,0,0,0,0,0.0,0.47,Mercat Sant Gervasi,53.2,34,Sarrià-Sant Gervasi
+28,Vallcarca i els Penitents,6,16928,30944,0,2,0,2,1.18,0.85,Mercat Vall d'Hebron -Taxonera,36.6,52,Gràcia
+29,el Coll,6,8056,23822,0,0,0,0,0.0,0.78,Mercat Vall d'Hebron -Taxonera,75.0,10,Gràcia
+30,la Salut,6,13947,29059,1,0,0,1,0.72,0.41,Mercat Lesseps,26.4,65,Gràcia
+31,la Vila de Gràcia,6,51477,28444,2,0,0,2,0.39,0.23,Mercat Abaceria Central,26.4,66,Gràcia
+32,el Camp d'en Grassot i Gràcia Nova,6,36422,28596,1,0,0,1,0.27,0.41,Mercat Estrella,38.0,50,Gràcia
+33,el Baix Guinardó,7,26277,25237,0,0,0,0,0.0,0.38,Mercat Estrella,57.4,30,Horta-Guinardó
+34,Can Baró,7,9645,23797,0,0,0,0,0.0,0.77,Mercat Estrella,75.0,11,Horta-Guinardó
+35,el Guinardó,7,39144,24270,1,0,0,1,0.26,0.51,Mercat Guinardó,50.9,37,Horta-Guinardó
+36,la Font d'en Fargues,7,9845,29694,0,0,0,0,0.0,0.79,Mercat Carmel,65.3,23,Horta-Guinardó
+37,el Carmel,7,33799,18280,1,0,0,1,0.3,0.22,Mercat Carmel,47.7,41,Horta-Guinardó
+38,la Teixonera,7,12727,20277,1,0,0,1,0.79,0.36,Mercat Vall d'Hebron -Taxonera,38.9,49,Horta-Guinardó
+39,Sant Genís dels Agudells,7,7890,20527,0,1,0,1,1.27,1.04,Mercat Vall d'Hebron -Taxonera,56.0,32,Horta-Guinardó
+40,Montbau,7,5353,22919,0,0,0,0,0.0,1.31,Mercat Vall d'Hebron -Taxonera,83.8,5,Horta-Guinardó
+41,la Vall d'Hebron,7,6087,25743,0,0,0,0,0.0,0.76,Mercat Horta,69.4,16,Horta-Guinardó
+42,la Clota,7,1123,24289,0,0,0,0,0.0,0.36,Mercat Horta,57.4,31,Horta-Guinardó
+43,Horta,7,31116,23912,1,0,0,1,0.32,1.07,Mercat Canyelles,60.2,27,Horta-Guinardó
+44,Vilapicina i la Torre Llobeta,8,26478,22272,0,0,0,0,0.0,0.21,Mercat Mercè,57.9,29,Nou Barris
+45,Porta,8,31199,20201,0,0,0,0,0.0,0.65,Mercat Mercè,80.6,7,Nou Barris
+46,el Turó de la Peira,8,17378,17500,1,0,0,1,0.58,0.44,Mercat Mercè,52.3,36,Nou Barris
+47,Can Peguera,8,2122,15994,0,1,0,1,4.71,0.53,Mercat Guineueta,49.1,39,Nou Barris
+48,la Guineueta,8,15624,22188,1,0,0,1,0.64,0.11,Mercat Guineueta,30.6,63,Nou Barris
+49,Canyelles,8,6906,21187,1,0,0,1,1.45,0.35,Mercat Canyelles,34.3,60,Nou Barris
+50,les Roquetes,8,17595,15717,1,0,0,1,0.57,0.38,Mercat Montserrat,52.8,35,Nou Barris
+51,Verdun,8,13507,16925,0,0,0,0,0.0,0.59,Mercat Montserrat,82.4,6,Nou Barris
+52,la Prosperitat,8,28174,18709,0,0,0,0,0.0,0.53,Mercat Montserrat,79.6,9,Nou Barris
+53,la Trinitat Nova,8,8128,15295,1,1,0,2,2.46,0.22,Mercat Trinitat,36.6,55,Nou Barris
+54,Torre Baró,8,3236,14872,0,0,0,0,0.0,0.59,Mercat Núria,86.6,3,Nou Barris
+55,Ciutat Meridiana,8,11493,13355,2,0,0,2,1.74,0.23,Mercat Núria,40.3,47,Nou Barris
+56,Vallbona,8,1440,15483,0,0,0,0,0.0,0.56,Mercat Ciutat Meridiana,84.3,4,Nou Barris
+57,la Trinitat Vella,9,11307,15413,0,2,0,2,1.77,0.79,Mercat Trinitat,59.3,28,Sant Andreu
+58,Baró de Viver,9,2668,15242,0,0,0,0,0.0,1.25,Mercat Bon Pastor,96.3,1,Sant Andreu
+59,el Bon Pastor,9,15871,18735,1,0,0,1,0.63,0.37,Mercat Bon Pastor,45.8,43,Sant Andreu
+60,Sant Andreu,9,59330,24597,1,0,0,1,0.17,0.28,Mercat Sant Andreu,41.2,46,Sant Andreu
+61,la Sagrera,9,31247,22790,1,0,0,1,0.32,0.45,Mercat Felip II,50.0,38,Sant Andreu
+62,el Congrés i els Indians,9,15254,23047,0,0,0,0,0.0,0.45,Mercat Felip II,67.1,19,Sant Andreu
+63,Navas,9,22607,23517,0,0,0,0,0.0,0.45,Mercat Felip II,65.3,24,Sant Andreu
+64,el Camp de l'Arpa del Clot,10,39535,24664,0,0,0,0,0.0,0.71,Mercat Clot,69.9,15,Sant Martí
+65,el Clot,10,26907,24470,1,0,0,1,0.37,0.27,Mercat Clot,34.3,59,Sant Martí
+66,el Parc i la Llacuna del Poblenou,10,17639,26699,0,0,0,0,0.0,0.72,Mercat Fort Pienc,67.6,18,Sant Martí
+67,la Vila Olímpica del Poblenou,10,9293,36618,0,0,0,0,0.0,1.3,Mercat Fort Pienc,66.7,21,Sant Martí
+68,el Poblenou,10,34736,27093,1,0,0,1,0.29,0.28,Mercat Poblenou - Unió,32.9,62,Sant Martí
+69,Diagonal Mar i el Front Marítim del Poblenou,10,13771,28985,0,0,0,0,0.0,0.79,Mercat Poblenou - Unió,67.1,20,Sant Martí
+70,el Besòs i el Maresme,10,30695,16908,1,0,0,1,0.33,0.67,Mercat Besòs,65.7,22,Sant Martí
+71,Provençals del Poblenou,10,22076,23093,0,0,0,0,0.0,0.86,Mercat Sant Martí,80.1,8,Sant Martí
+72,Sant Martí de Provençals,10,27035,21756,1,1,0,2,0.74,0.32,Mercat Provençals,36.6,54,Sant Martí
+73,la Verneda i la Pau,10,30938,20083,1,0,0,1,0.32,0.62,Mercat Sant Martí,62.5,26,Sant Martí

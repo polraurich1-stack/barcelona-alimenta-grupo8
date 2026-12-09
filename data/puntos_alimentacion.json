@@ -1,0 +1,482 @@
+[
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Barceloneta",
+  "lat": 41.380246,
+  "lon": 2.189281,
+  "direccion": "Plaça del Poeta Boscà 1",
+  "barri": 3
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Boqueria - Sant Josep",
+  "lat": 41.382049,
+  "lon": 2.172271,
+  "direccion": "Carrer la Rambla 89",
+  "barri": 1
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Santa Caterina",
+  "lat": 41.386395,
+  "lon": 2.178177,
+  "direccion": "Av Francesc Cambó 16",
+  "barri": 4
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Concepció",
+  "lat": 41.395568,
+  "lon": 2.169072,
+  "direccion": "Carrer d'Aragó 311",
+  "barri": 7
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Sagrada Família",
+  "lat": 41.405718,
+  "lon": 2.177029,
+  "direccion": "Carrer de Padilla 255",
+  "barri": 6
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Ninot",
+  "lat": 41.387857,
+  "lon": 2.154412,
+  "direccion": "Carrer de Mallorca 133",
+  "barri": 8
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Sant Antoni",
+  "lat": 41.378973,
+  "lon": 2.162394,
+  "direccion": "Carrer del Comte d'Urgell 1",
+  "barri": 10
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat d'Hostafrancs",
+  "lat": 41.375162,
+  "lon": 2.143854,
+  "direccion": "Carrer de la Creu Coberta 93",
+  "barri": 15
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat de Sants",
+  "lat": 41.374741,
+  "lon": 2.133755,
+  "direccion": "C Sant Jordi 6",
+  "barri": 18
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat de la Marina",
+  "lat": 41.36038,
+  "lon": 2.139193,
+  "direccion": "Passeig de la Zona Franca 178",
+  "barri": 13
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Les Corts",
+  "lat": 41.384078,
+  "lon": 2.129805,
+  "direccion": "Travessera de les Corts 215",
+  "barri": 19
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Galvany",
+  "lat": 41.396682,
+  "lon": 2.143679,
+  "direccion": "Carrer de Santaló 65",
+  "barri": 26
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Sarrià",
+  "lat": 41.399836,
+  "lon": 2.120723,
+  "direccion": "Pg Reina Elisenda Montcada 8",
+  "barri": 23
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Tres Torres",
+  "lat": 41.399945,
+  "lon": 2.131281,
+  "direccion": "Carrer dels Vergós 2",
+  "barri": 24
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Sant Gervasi",
+  "lat": 41.405663,
+  "lon": 2.138546,
+  "direccion": "Plaça de Joaquim Folguera 6",
+  "barri": 25
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Abaceria Central",
+  "lat": 41.402216,
+  "lon": 2.159362,
+  "direccion": "Travessera de Gràcia 186",
+  "barri": 31
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Lesseps",
+  "lat": 41.409132,
+  "lon": 2.152058,
+  "direccion": "Carrer de Verdi 200",
+  "barri": 30
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Canyelles",
+  "lat": 41.441988,
+  "lon": 2.164427,
+  "direccion": "Carrer d'Antonio Machado 10",
+  "barri": 49
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Fort Pienc",
+  "lat": 41.395774,
+  "lon": 2.182541,
+  "direccion": "Pl Fort Pienc 3",
+  "barri": 5
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Llibertat",
+  "lat": 41.399738,
+  "lon": 2.153748,
+  "direccion": "Plaça de la Llibertat 27",
+  "barri": 31
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Estrella",
+  "lat": 41.409911,
+  "lon": 2.163993,
+  "direccion": "Carrer de Pi i Margall 73",
+  "barri": 32
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Carmel",
+  "lat": 41.42374,
+  "lon": 2.15581,
+  "direccion": "C Llobregós 149",
+  "barri": 37
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Guinardó",
+  "lat": 41.419152,
+  "lon": 2.179721,
+  "direccion": "C Teodor Llorente 10",
+  "barri": 35
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Mercè",
+  "lat": 41.430483,
+  "lon": 2.173599,
+  "direccion": "Passeig de Fabra i Puig 270",
+  "barri": 46
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Trinitat",
+  "lat": 41.448692,
+  "lon": 2.184233,
+  "direccion": "Carrer de la Pedrosa 21",
+  "barri": 53
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Bon Pastor",
+  "lat": 41.435982,
+  "lon": 2.206155,
+  "direccion": "Carrer de Sant Adrià 154",
+  "barri": 59
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Felip II",
+  "lat": 41.422026,
+  "lon": 2.185093,
+  "direccion": "Carrer de Felip II 118",
+  "barri": 61
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Sant Andreu",
+  "lat": 41.434893,
+  "lon": 2.188393,
+  "direccion": "Plaça del Mercadal 41",
+  "barri": 60
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Clot",
+  "lat": 41.407617,
+  "lon": 2.188644,
+  "direccion": "Plaça del Mercat 26",
+  "barri": 65
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Sant Martí",
+  "lat": 41.418629,
+  "lon": 2.205298,
+  "direccion": "Carrer de Puigcerdà 206",
+  "barri": 73
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Besòs",
+  "lat": 41.419232,
+  "lon": 2.215129,
+  "direccion": "C Jaume Huguet 38",
+  "barri": 70
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Poblenou - Unió",
+  "lat": 41.401022,
+  "lon": 2.205429,
+  "direccion": "Pl Unió 25",
+  "barri": 68
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Provençals",
+  "lat": 41.419458,
+  "lon": 2.196485,
+  "direccion": "Carrer de Menorca 19",
+  "barri": 72
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Vall d'Hebron -Taxonera",
+  "lat": 41.424062,
+  "lon": 2.142452,
+  "direccion": "Pg Vall d'Hebron 130",
+  "barri": 38
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Horta",
+  "lat": 41.429219,
+  "lon": 2.15731,
+  "direccion": "Carrer de Lisboa 34",
+  "barri": 43
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Guineueta",
+  "lat": 41.438653,
+  "lon": 2.170246,
+  "direccion": "Passeig de Valldaura 186",
+  "barri": 48
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Montserrat",
+  "lat": 41.44709,
+  "lon": 2.179571,
+  "direccion": "Carrer de les Torres 1",
+  "barri": 50
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Ciutat Meridiana",
+  "lat": 41.461692,
+  "lon": 2.177791,
+  "direccion": "Carrer de Costabona 4",
+  "barri": 55
+ },
+ {
+  "tipo": "mercat",
+  "nombre": "Mercat Núria",
+  "lat": 41.459952,
+  "lon": 2.172637,
+  "direccion": "Avinguda dels Rasos de Peguera 186",
+  "barri": 55
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Collserola",
+  "lat": 41.416357,
+  "lon": 2.134451,
+  "direccion": "C Carles Pirozzini 2",
+  "barri": 25
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Torre Melina",
+  "lat": 41.37666,
+  "lon": 2.110309,
+  "direccion": "Carrer de Josep Sunyol i Garriga 8",
+  "barri": 20
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà",
+  "lat": 41.452965,
+  "lon": 2.188037,
+  "direccion": "C Garbí 2",
+  "barri": 53
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà de Pedralbes",
+  "lat": 41.394332,
+  "lon": 2.111577,
+  "direccion": "C Castellet 2",
+  "barri": 21
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà de Sant Pau del Camp",
+  "lat": 41.375794,
+  "lon": 2.169246,
+  "direccion": "C Abat Safont 12",
+  "barri": 1
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà de l'Avi",
+  "lat": 41.415613,
+  "lon": 2.14823,
+  "direccion": "C Torrent del Remei 2",
+  "barri": 28
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà de Turull",
+  "lat": 41.413495,
+  "lon": 2.147789,
+  "direccion": "Ptge Turull 10",
+  "barri": 28
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Parc de la Trinitat",
+  "lat": 41.449269,
+  "lon": 2.195655,
+  "direccion": "Pg Santa Coloma 60",
+  "barri": 57
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Masia Can Cadena",
+  "lat": 41.420806,
+  "lon": 2.198186,
+  "direccion": "C Menorca 27",
+  "barri": 72
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Masia Can Mestres",
+  "lat": 41.359715,
+  "lon": 2.145157,
+  "direccion": "Camí Can Clos 1",
+  "barri": 13
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Masia Can Soler",
+  "lat": 41.425029,
+  "lon": 2.130702,
+  "direccion": "Ctra Sant Cugat 114",
+  "barri": 39
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Sagrada Família",
+  "lat": 41.402677,
+  "lon": 2.180639,
+  "direccion": "C Padilla 199",
+  "barri": 6
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Can Pujades",
+  "lat": 41.414821,
+  "lon": 2.098509,
+  "direccion": "Camí Múrgola 13",
+  "barri": 22
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà Baró de Viver",
+  "lat": 41.449723,
+  "lon": 2.198833,
+  "direccion": "Pg Santa Coloma 125",
+  "barri": 57
+ },
+ {
+  "tipo": "hort",
+  "nombre": "Hort Urbà de Can Peguera",
+  "lat": 41.434021,
+  "lon": 2.164193,
+  "direccion": "C Camós 3",
+  "barri": 47
+ },
+ {
+  "tipo": "fira",
+  "nombre": "Fira d'Embotits Artesanals · Plaça de Sarrià",
+  "lat": 41.400145,
+  "lon": 2.122383,
+  "direccion": "Pl Sarrià 1",
+  "barri": 23
+ },
+ {
+  "tipo": "fira",
+  "nombre": "Fira del Col·lectiu d'Artesans d'Alimentació · Plaça del Pi",
+  "lat": 41.382327,
+  "lon": 2.173576,
+  "direccion": "Pl Pi 1",
+  "barri": 2
+ },
+ {
+  "tipo": "fira",
+  "nombre": "Fira Tradicional de Productes Naturals de la Plaça Sagrada Família",
+  "lat": 41.408686,
+  "lon": 2.174215,
+  "direccion": "Avinguda de Gaudí 55",
+  "barri": 6
+ },
+ {
+  "tipo": "fira",
+  "nombre": "Fira de Productes Tradicionals Catalans · Plaça del Pi",
+  "lat": 41.382327,
+  "lon": 2.173576,
+  "direccion": "Pl Pi 1",
+  "barri": 2
+ },
+ {
+  "tipo": "fira",
+  "nombre": "Mercat de Pagès de Sants-Les Corts",
+  "lat": 41.379295,
+  "lon": 2.1295,
+  "direccion": "Rambla del Brasil 58",
+  "barri": 18
+ },
+ {
+  "tipo": "fira",
+  "nombre": "Mercat de la Terra Slow Food Barcelona",
+  "lat": 41.374629,
+  "lon": 2.17231,
+  "direccion": "Avinguda del Paral·lel 49",
+  "barri": 11
+ }
+]
