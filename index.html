@@ -35,9 +35,17 @@
         <label><input type="checkbox" data-t="fira" checked> <span class="sw fira"></span>Ferias alimentarias</label>
       </fieldset>
       <div id="legend" class="legend"></div>
-      <p class="hint">Pulsa un barrio para ver su ficha.</p>
+      <label class="ctl-label" for="goto" style="margin-top:18px">Ir a un barrio</label>
+      <select id="goto" class="goto"><option value="">Elige un barrio…</option></select>
+      <p class="hint">Rueda del ratón para hacer zoom, arrastra para moverte y pulsa un barrio para ver su ficha.</p>
     </div>
-    <div id="map" role="region" aria-label="Mapa de barrios de Barcelona"></div>
+    <div class="mapbox" id="mapbox">
+      <div id="map" role="region" aria-label="Mapa de barrios de Barcelona"></div>
+      <div class="maptools">
+        <button type="button" id="btn-expand" aria-pressed="false" title="Ampliar el mapa a pantalla completa">⤢ Ampliar mapa</button>
+        <button type="button" id="btn-reset" title="Volver a ver toda la ciudad">Ver toda la ciudad</button>
+      </div>
+    </div>
     <aside class="panel" id="panel" aria-live="polite"></aside>
   </section>
 
