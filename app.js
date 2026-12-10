@@ -54,9 +54,10 @@
   ].map(([v, l, cl]) => `<div class="kpi"><div class="v ${cl}">${v}</div><div class="l">${l}</div></div>`).join('');
 
   // Mapa
-  const map = L.map('map', { zoomSnap: 0.25, scrollWheelZoom: false }).setView([41.395, 2.165], 12.25);
+  const map = L.map('map', { zoomSnap: 0.25, zoomDelta: 0.5, wheelPxPerZoomLevel: 120, scrollWheelZoom: true, minZoom: 11, maxZoom: 17,
+    maxBounds: [[41.25, 1.95], [41.55, 2.35]], maxBoundsViscosity: 0.8 }).setView([41.395, 2.165], 12.25);
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
-    attribution: 'Mapa base © Esri, HERE, Garmin, © OpenStreetMap', maxZoom: 16 }).addTo(map);
+    attribution: 'Mapa base © Esri, HERE, Garmin, © OpenStreetMap', maxZoom: 17, maxNativeZoom: 16 }).addTo(map);
   let current = 'prioridad', selected = null;
   const layer = L.geoJSON(geo, {
     style: f => ({ weight: 1, color: '#FFFDF7', fillOpacity: .85, fillColor: color(current, byCode.get(f.properties.codigo)[current]) }),
@@ -66,8 +67,36 @@
       l.on('click', () => select(r.codigo));
     }
   }).addTo(map);
-  map.fitBounds(layer.getBounds(), { padding: [10, 10] });
-  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, pane: 'shadowPane' }).addTo(map);
+  const cityBounds = layer.getBounds();
+  map.fitBounds(cityBounds, { padding: [10, 10] });
+
+  // Nombres de barrio: aparecen al acercarse
+  const nameLabels = L.layerGroup();
+  layer.eachLayer(l => {
+    const r = byCode.get(l.feature.properties.codigo);
+    nameLabels.addLayer(L.marker(l.getBounds().getCenter(), { interactive: false, keyboard: false,
+      icon: L.divIcon({ className: 'blabel', html: `<span>${r.barrio}</span>`, iconSize: null }) }));
+  });
+  const syncLabels = () => map.getZoom() >= 13.5 ? nameLabels.addTo(map) : map.removeLayer(nameLabels);
+  map.on('zoomend', syncLabels);
+
+  // Ampliar / reducir el mapa
+  const box = document.getElementById('mapbox'), bExp = document.getElementById('btn-expand');
+  function setExpanded(on) {
+    box.classList.toggle('expanded', on); document.body.classList.toggle('noscroll', on); document.body.classList.toggle('mapexp', on);
+    bExp.setAttribute('aria-pressed', on); bExp.textContent = on ? '✕ Cerrar mapa ampliado' : '⤢ Ampliar mapa';
+    setTimeout(() => { map.invalidateSize(); }, 60);
+  }
+  bExp.addEventListener('click', () => setExpanded(!box.classList.contains('expanded')));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('expanded')) setExpanded(false); });
+  document.getElementById('btn-reset').addEventListener('click', () => map.flyToBounds(cityBounds, { padding: [10, 10], duration: .6 }));
+  const zoomTo = code => layer.eachLayer(l => { if (l.feature.properties.codigo === code) map.flyToBounds(l.getBounds(), { maxZoom: 15, padding: [30, 30], duration: .6 }); });
+
+  // Ir a un barrio
+  const sel = document.getElementById('goto');
+  sel.innerHTML += [...rows].sort((a, b) => a.barrio.localeCompare(b.barrio, 'es')).map(r => `<option value="${r.codigo}">${r.barrio} (${r.distrito_nombre})</option>`).join('');
+  sel.addEventListener('change', () => { if (sel.value) { select(+sel.value); zoomTo(+sel.value); } });
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 17, maxNativeZoom: 16, pane: 'shadowPane' }).addTo(map);
 
   const PCOL = { mercat: '#1F2A1E', hort: '#3E9C5A', fira: '#E07A2F' };
   const PNAME = { mercat: 'Mercado municipal', hort: 'Huerto urbano', fira: 'Feria alimentaria' };
@@ -148,7 +177,7 @@
   document.querySelectorAll('#rank tbody, #all tbody').forEach(tb => tb.addEventListener('click', e => {
     const tr = e.target.closest('tr'); if (!tr) return;
     const code = +tr.dataset.c; select(code);
-    layer.eachLayer(l => { if (l.feature.properties.codigo === code) map.fitBounds(l.getBounds(), { maxZoom: 14 }); });
+    zoomTo(code);
     document.getElementById('map').scrollIntoView({ behavior: 'smooth', block: 'center' });
   }));
 
