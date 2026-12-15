@@ -141,7 +141,13 @@
   }
   function select(code) {
     const r = byCode.get(code); selected = code;
-    layer.eachLayer(l => l.setStyle({ weight: l.feature.properties.codigo === code ? 3 : 1, color: l.feature.properties.codigo === code ? '#1F2A1E' : '#FFFDF7' }));
+    layer.eachLayer(l => {
+      const on = l.feature.properties.codigo === code, el = l.getElement && l.getElement();
+      l.setStyle({ weight: on ? 3.5 : 1, color: '#FFFDF7' });
+      if (el) el.classList.toggle('sel', on);
+      if (on) l.bringToFront();
+    });
+    Object.values(groups).forEach(g => g.eachLayer(m => m.bringToFront()));
     const list = pts.filter(p => p.barri === code);
     const [iv] = intervention(r);
     panel.innerHTML = `<h3>${r.barrio}</h3><p class="d">${r.distrito_nombre} · ${fmt(r.poblacion)} habitantes (2026)</p>

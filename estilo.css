@@ -103,3 +103,6 @@ table.rank{width:100%;border-collapse:collapse;font-size:14px}
 body.mapexp .panel{position:fixed;right:24px;top:76px;max-height:calc(100vh - 100px);width:340px;z-index:2100;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 body.mapexp .mapbox.expanded .maptools{right:380px}
 @media (max-width:800px){body.mapexp .panel{display:none}body.mapexp .mapbox.expanded .maptools{right:24px}}
+/* Selección de barrio: sin recuadro de foco y con un contorno suave */
+.leaflet-interactive:focus,.leaflet-container path:focus{outline:none}
+.leaflet-interactive.sel{filter:drop-shadow(0 0 3px rgba(31,42,30,.45))}
